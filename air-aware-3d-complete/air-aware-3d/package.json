@@ -1,0 +1,18 @@
+{
+  "name": "air-aware-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AIR AWARE 3D - AI-Powered Air Pollution Monitoring, Prediction & Public Health Intelligence Platform",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test:unit": "npm --prefix backend test && npm --prefix frontend test",
+    "test:ml": "python -m pytest ml-service/tests -v",
+    "test:e2e": "npx playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.49.1"
+  }
+}
